@@ -1,17 +1,16 @@
 
 # Hey, I'm Hasini — Welcome to my Space! 👋
 
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hasini2k07/Hasini2k07/main/developer-banner.jpg" width="100%" />
+<img src="https://raw.githubusercontent.com/Hasini2k07/Hasini2k07/main/developer-banner.jpg.jpg" width="100%" />
 
 <br/>
 
 ### 💻 Full-Stack Developer | CSE Student
 
 *Turning ideas into code and building things for the web.*
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Full-Stack+Development;Building+Creative+Projects;Always+Learning+Something+New" />
 
 </div>
 

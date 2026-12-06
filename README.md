@@ -1,9 +1,10 @@
 
+
 # Hey, I'm Hasini — Welcome to my Space! 👋
 
 <div align="center">
 
-<img src="./Hasini%20Signature%20Reveal%20Animation.gif" width="100%" alt="Hasini Animated Banner" />
+<img src="./Helloworld.jpg" width="100%" alt="Hello World Coding Banner" />
 
 <br/>
 
@@ -12,6 +13,7 @@
 *Turning ideas into code and building things for the web.*
 
 </div>
+
 
 
 ---

@@ -1,10 +1,8 @@
-
 # Hey, I'm Hasini — Welcome to my Space! 👋
-
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Hasini2k07/Hasini2k07/main/developer-banner.jpg.jpg" width="100%" />
+<img src="./hasini-banner.gif" width="100%" />
 
 <br/>
 

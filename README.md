@@ -1,5 +1,3 @@
-
-
 # Hey, I'm Hasini — Welcome to my Space! 👋
 
 <div align="center">
@@ -13,8 +11,6 @@
 *Turning ideas into code and building things for the web.*
 
 </div>
-
-
 
 ---
 
@@ -84,6 +80,15 @@
 <a href="https://github.com/Hasini2k07">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
+<a href="https://www.linkedin.com/in/hasini-ksp-34853a333/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:hasini2k07@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
 
 </div>
 

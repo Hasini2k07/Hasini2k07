@@ -6,7 +6,7 @@
 
 <br/>
 
-### 💻 Full-Stack Developer | CSE Student
+### 💻 CSE Student | Exploring Full-Stack Development
 
 *Turning ideas into code and building things for the web.*
 

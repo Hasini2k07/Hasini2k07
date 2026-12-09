@@ -1,4 +1,4 @@
-# Hey, I'm Hasini — Welcome to my Space! 👋
+# 👋 Hey, I'm Hasini!
 
 <div align="center">
 
@@ -8,7 +8,13 @@
 
 ### 💻 Full-Stack Developer | CSE Student
 
-*Turning ideas into code and building things for the web.*
+**Building Ideas · Writing Code · Creating Impact**
+
+*Passionate about technology, creativity and solving real-world problems.*
+
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;CSE+Student;Python+%7C+Java+%7C+JavaScript;Always+Learning+Something+New!" />
 
 </div>
 
@@ -16,27 +22,33 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 CSE Student at Aditya University
-- 💻 Interested in Full-Stack Development
-- 🌱 Currently exploring web development and software engineering
-- 🚀 Love building practical projects and experimenting with new ideas
-- 🎯 Focused on improving my coding and problem-solving skills
+🎓 **Education:** CSE Student at Aditya University
+
+💻 **Interests:** Full-Stack Development & Software Engineering
+
+🌱 **Currently Exploring:** Web Development, Python and AI Applications
+
+🚀 **Passionate About:** Building practical projects and creative solutions
+
+🎯 **Goal:** Continuously improving my technical skills and becoming a better developer.
+
+💡 I enjoy turning ideas into functional applications and learning something new with every project.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Technical Skills
 
 <div align="center">
 
-### Languages
+### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,js,python" />
+<img src="https://skillicons.dev/icons?i=java,python,js" />
 
-### Web Development
+### 🌐 Web Technologies
 
 <img src="https://skillicons.dev/icons?i=html,css" />
 
-### Tools
+### ⚙️ Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
@@ -44,7 +56,9 @@
 
 ---
 
-## 🚀 My Projects
+## 🚀 Featured Projects
+
+<div align="center">
 
 | Project | Description |
 |:---|:---|
@@ -55,9 +69,11 @@
 | 📊 **Contest Tracker** | A platform for tracking coding contests. |
 | 🛍️ **Amazon UI Clone** | A clone of Amazon's user interface. |
 
+</div>
+
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -73,22 +89,19 @@
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Let's Connect!
 
 <div align="center">
 
 <a href="https://github.com/Hasini2k07">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
 <a href="https://www.linkedin.com/in/hasini-ksp-34853a333/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
 <a href="mailto:hasini2k07@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
 
 </div>
 
@@ -96,10 +109,14 @@
 
 <div align="center">
 
-### 💙 Thanks for visiting my space!
+### 💙 Thanks for visiting my GitHub profile!
 
-*Code. Create. Learn. Repeat.*
+**✨ Code. Create. Learn. Repeat. ✨**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:141E30&height=100&section=footer" />
+*Always curious. Always creating. Always growing.*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:141E30&height=120&section=footer" />
 
 </div>

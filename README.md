@@ -85,7 +85,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:hasini2k07@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&to=hasini2k07@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 

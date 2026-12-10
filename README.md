@@ -1,16 +1,16 @@
 # Hey, I'm Hasini — Welcome to my Space! 👋
 
-\<div align="center">
+<div align="center">
 
-\<img src="./Helloworld.jpg" width="100%" alt="Hello World Coding Banner" />
+<img src="./Helloworld.jpg" width="100%" alt="Hello World Coding Banner" />
 
-\<br/>
+<br/>
 
 ### 💻 CSE Student | Exploring Full-Stack Development
 
 *Turning ideas into code and building things for the web.*
 
-\</div>
+</div>
 
 ---
 
@@ -26,116 +26,79 @@
 
 ## 🛠️ Tech Stack & Tools
 
-\<div align="center">
+<div align="center">
 
-### 💻 Programming Languages
+### Languages
 
-\<img src="[https://skillicons.dev/icons?i=java,js,python](https://skillicons.dev/icons?i=java,js,python)" />
+<img src="https://skillicons.dev/icons?i=java,js,python" />
 
-### 🌐 Web Development
+### Web Development
 
-\<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" />
+<img src="https://skillicons.dev/icons?i=html,css" />
 
-### ⚙️ Tools & Platforms
+### Tools
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
-\</div>
-
----
-
-## 🚀 Featured Projects
-
-\<div align="center">
-
-### 🎉 Unifest
-
-*Bringing campus events together in one place.*
-
-A platform to discover, organize and experience exciting campus events.
+</div>
 
 ---
 
-### 🏦 Loan Risk Assessment System
+## 🚀 My Projects
 
-*Smarter insights for better lending decisions.*
-
-A system designed to assess loan applications and evaluate financial risk.
-
----
-
-### 🏥 Hospital Management System
-
-*Simplifying healthcare management.*
-
-A system designed to organize hospital operations and manage healthcare-related activities.
-
----
-
-### 🎟️ Eventure
-
-*Making every event an experience.*
-
-An event-focused web application designed to make event discovery and management easier.
-
----
-
-### 🛒 Amazon UI Clone
-
-*Recreating a familiar shopping experience.*
-
-A frontend project inspired by Amazon's e-commerce interface.
-
----
-
-### 📊 Contest Tracker
-
-*Stay updated. Keep competing. Keep growing.*
-
-A platform to track coding contests and stay informed about programming competitions.
-
-\</div>
+| Project | Description |
+|:---|:---|
+| 🎉 **Unifest** | A platform to discover, organize and experience campus events. |
+| 🏥 **Hospital Management System** | A system designed to manage hospital-related operations. |
+| 🎟️ **Eventure** | An event-related web application. |
+| 🛒 **Amazon Clone** | An e-commerce website clone. |
+| 📊 **Contest Tracker** | A platform for tracking coding contests. |
+| 🛍️ **Amazon UI Clone** | A clone of Amazon's user interface. |
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Hasini2k07&show_icons=true&theme=tokyonight&hide_border=true&title_color=00D9FF&icon_color=00D9FF](https://github-readme-stats.vercel.app/api?username=Hasini2k07\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=00D9FF\&icon_color=00D9FF)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hasini2k07&show_icons=true&theme=tokyonight&hide_border=true&title_color=00D9FF&icon_color=00D9FF" />
 
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Hasini2k07&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Hasini2k07\&theme=tokyonight\&hide_border=true)" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Hasini2k07&theme=tokyonight&hide_border=true" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="60%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Hasini2k07&layout=compact&theme=tokyonight&hide_border=true&title_color=00D9FF](https://github-readme-stats.vercel.app/api/top-langs/?username=Hasini2k07\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=00D9FF)" />
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hasini2k07&layout=compact&theme=tokyonight&hide_border=true&title_color=00D9FF" />
 
-\</div>
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Hasini2k07](https://github.com/Hasini2k07)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="https://github.com/Hasini2k07">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<a href="[https://www.linkedin.com/in/hasini-ksp-34853a333/](https://www.linkedin.com/in/hasini-ksp-34853a333/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+<a href="https://www.linkedin.com/in/hasini-ksp-34853a333/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-\<a href="[https://mail.google.com/mail/?view=cm&to=hasini2k07@gmail.com](https://mail.google.com/mail/?view=cm\&to=hasini2k07@gmail.com)" target="\_blank">
-\<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
+<a href="mailto:hasini2k07@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💙 Thanks for visiting my space!
 
 *Code. Create. Learn. Repeat.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:141E30&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00D9FF,100:141E30\&height=100\&section=footer)" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:141E30&height=100&section=footer" />
 
-\</div>
+</div>

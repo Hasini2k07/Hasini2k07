@@ -1,4 +1,4 @@
-# Hey, I'm Hasini — Welcome to my Spac! 👋
+# Hey, I'm Hasini — Welcome to my Space! 👋
 
 <div align="center">
 
